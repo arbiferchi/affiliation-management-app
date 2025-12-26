@@ -1,0 +1,505 @@
+[{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb83"
+  },
+  "contractId": "S-26945954",
+  "__v": 0,
+  "campaignId": "25356",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "46793",
+        "eventTypeName": "Recurring Sales",
+        "defaultPayoutRate": "0",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d4"
+        }
+      },
+      {
+        "eventTypeId": "46792",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "4",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d5"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb84"
+  },
+  "contractId": "S-26923053",
+  "__v": 0,
+  "campaignId": "15885",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "29974",
+        "eventTypeName": "Online sale",
+        "defaultPayoutRate": "5",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d6"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb85"
+  },
+  "contractId": "S-26916039",
+  "__v": 0,
+  "campaignId": "29924",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "52394",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "15",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d7"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb86"
+  },
+  "contractId": "S-26899472",
+  "__v": 0,
+  "campaignId": "21254",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "40267",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "30",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d8"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb87"
+  },
+  "contractId": "S-26899027",
+  "__v": 0,
+  "campaignId": "29354",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "51978",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "4",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8d9"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb88"
+  },
+  "contractId": "S-26870489",
+  "__v": 0,
+  "campaignId": "14074",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "26201",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "6",
+        "eventCategory": "SALE",
+        "payoutLevel": "ITEM",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8da"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.956Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb89"
+  },
+  "contractId": "S-26855416",
+  "__v": 0,
+  "campaignId": "28430",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "51112",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "15",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8db"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8a"
+  },
+  "contractId": "S-26855409",
+  "__v": 0,
+  "campaignId": "29754",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "52238",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "5",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8dc"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8b"
+  },
+  "contractId": "S-26853065",
+  "__v": 0,
+  "campaignId": "26773",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "48770",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "30",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8dd"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8c"
+  },
+  "contractId": "S-26852658",
+  "__v": 0,
+  "campaignId": "10252",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "18425",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "4",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8de"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8d"
+  },
+  "contractId": "S-26851546",
+  "__v": 0,
+  "campaignId": "15155",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "28461",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "10",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8df"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8e"
+  },
+  "contractId": "S-26850803",
+  "__v": 0,
+  "campaignId": "30711",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "52946",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "15",
+        "eventCategory": "SALE",
+        "payoutLevel": "ITEM",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8e0"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb8f"
+  },
+  "contractId": "S-26850708",
+  "__v": 0,
+  "campaignId": "14044",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "26078",
+        "eventTypeName": "Online Sale API - FR",
+        "defaultPayoutRate": "2",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8e1"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb90"
+  },
+  "contractId": "S-26850707",
+  "__v": 0,
+  "campaignId": "21526",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "40689",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "8",
+        "eventCategory": "SALE",
+        "payoutLevel": "ITEM",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8e2"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "679cdb89d9d2d864923adb91"
+  },
+  "contractId": "S-26850706",
+  "__v": 0,
+  "campaignId": "17212",
+  "createdAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  },
+  "lastSynced": {
+    "$date": "2025-01-30T13:08:07.000Z"
+  },
+  "status": "ACTIVE",
+  "syncedBy": "arbiferchi",
+  "terms": {
+    "eventPayouts": [
+      {
+        "eventTypeId": "32989",
+        "eventTypeName": "Online Sale",
+        "defaultPayoutRate": "10",
+        "eventCategory": "SALE",
+        "payoutLevel": "ORDER",
+        "_id": {
+          "$oid": "679cdb87ea01da12e9c1f8e3"
+        }
+      }
+    ]
+  },
+  "updatedAt": {
+    "$date": "2025-01-31T14:17:43.957Z"
+  }
+}]

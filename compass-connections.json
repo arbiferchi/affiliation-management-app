@@ -1,0 +1,45 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "7830413b-bf5b-47ae-a5e4-357c8d687a75",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1732187643318"
+        }
+      },
+      "favorite": {
+        "name": "etap"
+      },
+      "savedConnectionType": "favorite",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://arbiferchichi53:arbiferchichi@cluster0.cnmzlk8.mongodb.net/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "c56deeb9-bbb7-46c7-a681-e3beb3092718",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1737533027174"
+        }
+      },
+      "favorite": {
+        "name": "Mayview",
+        "color": "color1"
+      },
+      "savedConnectionType": "favorite",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://Arbi:ugrkjFbv4DZW4TFy@cluster0.2nr3t.mongodb.net/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
