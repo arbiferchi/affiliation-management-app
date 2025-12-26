@@ -18,9 +18,7 @@
 
     app.use(express.json());
 
-   // app.use('/api/affiliate-links', affiliateLinksRouter);
-    //app.use('/api', productroutesRouter); // Include your routes
-// Routes
+
 app.use('/api/sync', syncRoutes);
 
 app.use('/api/match', matchRoutes);
